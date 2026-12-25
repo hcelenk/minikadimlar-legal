@@ -3,23 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minik Adımlar (Tiny Steps) - Legal Dokümanlar</title>
-    <meta name="description" content="Minik Adımlar (Tiny Steps) uygulaması gizlilik politikası ve kullanım koşulları.">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Minik Adımlar (Tiny Steps) - Yasal Dokümanlar</title>
+    <meta name="description" content="Minik Adımlar (Tiny Steps) gizlilik politikası, kullanım koşulları, KVKK aydınlatma metni, çerez tercihleri ve hesap silme.">
     <style>
         :root {
-            --primary: #FF7B9C; /* A soft pink/salmon color often used in pregnancy apps */
-            --primary-dark: #E85D83;
-            --bg-color: #F8F9FA;
-            --text-color: #333333;
-            --card-bg: #FFFFFF;
+            --primary: #6e4bd8;
+            --primary-dark: #5838ba;
+            --accent: #ec5fa6;
+            --bg-color: #fbf8fd;
+            --text-color: #2a2150;
+            --muted: #64587e;
+            --card-bg: #ffffff;
+            --line: #ebe4f5;
         }
+        * { box-sizing: border-box; }
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             background-color: var(--bg-color);
             color: var(--text-color);
             margin: 0;
-            padding: 0;
+            padding: 24px 16px;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -28,76 +31,80 @@
         }
         .container {
             background-color: var(--card-bg);
-            padding: 40px;
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-            max-width: 600px;
-            width: 90%;
+            padding: 40px 28px;
+            border-radius: 26px;
+            max-width: 580px;
+            width: 100%;
             border-top: 5px solid var(--primary);
         }
+        .eyebrow {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            color: var(--accent);
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
         h1 {
-            color: var(--primary);
+            color: var(--text-color);
             font-size: 28px;
-            margin-bottom: 10px;
+            margin: 0 0 10px;
         }
         p {
-            color: #666;
+            color: var(--muted);
             line-height: 1.6;
-            margin-bottom: 30px;
+            margin: 0 0 28px;
+            font-size: 15px;
         }
         .btn-container {
             display: flex;
             flex-direction: column;
-            gap: 15px;
+            gap: 12px;
         }
         .btn {
-            display: inline-block;
+            display: block;
             background-color: var(--primary);
-            color: white;
+            color: #ffffff;
             text-decoration: none;
-            padding: 15px 25px;
-            border-radius: 10px;
+            padding: 15px 22px;
+            border-radius: 999px;
             font-weight: 600;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(255, 123, 156, 0.3);
+            font-size: 15px;
+            transition: opacity 0.2s ease;
         }
-        .btn:hover {
-            background-color: var(--primary-dark);
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(255, 123, 156, 0.4);
+        .btn:hover { opacity: 0.92; }
+        .btn-tonal {
+            background-color: #f2ecfb;
+            color: var(--text-color);
         }
-        .btn-outline {
-            background-color: transparent;
-            color: var(--primary);
-            border: 2px solid var(--primary);
-            box-shadow: none;
-        }
-        .btn-outline:hover {
-            background-color: rgba(255, 123, 156, 0.1);
-            color: var(--primary-dark);
-            transform: translateY(-2px);
-            box-shadow: none;
+        .btn-soft-pink {
+            background-color: #fff0f5;
+            color: #a6346d;
         }
         .footer {
-            margin-top: 30px;
+            margin-top: 28px;
             font-size: 12px;
-            color: #999;
+            color: var(--muted);
         }
     </style>
 </head>
 <body>
     <div class="container">
+        <div class="eyebrow">Ebeveyn &amp; Bebek</div>
         <h1>Minik Adımlar (Tiny Steps)</h1>
-        <p>Uygulamamızı güvenle kullanabilmeniz için hazırladığımız yasal dokümanlarımıza aşağıdan ulaşabilirsiniz. Şeffaflık ve gizliliğiniz bizim için önemlidir.</p>
-        
+        <p>Uygulamamızı güvenle kullanabilmeniz için hazırladığımız tüm yasal ve gizlilik dokümanlarına aşağıdan ulaşabilirsiniz.</p>
+
         <div class="btn-container">
             <a href="privacy-policy.html" class="btn">Gizlilik Politikası (Privacy Policy)</a>
-            <a href="delete-account.html" class="btn btn-outline">Hesap silme (Delete account)</a>
-            <a href="terms-of-service.html" class="btn btn-outline">Kullanım Koşulları (Terms of Service)</a>
+            <a href="terms-of-service.html" class="btn btn-tonal">Kullanım Şartları (Terms of Service)</a>
+            <a href="kvkk.html" class="btn btn-tonal">KVKK Aydınlatma Metni</a>
+            <a href="cookies.html" class="btn btn-soft-pink">Çerez ve SDK Tercihleri</a>
+            <a href="delete-account.html" class="btn btn-tonal">Hesap Silme (Delete Account)</a>
         </div>
-        
+
         <div class="footer">
-            &copy; 2026 Minik Adımlar. Tüm hakları saklıdır.
+            Veri Sorumlusu: Hasan ÇELENK · info@hasancelenk.com<br>
+            &copy; 2026 Minik Adımlar (Tiny Steps). Tüm hakları saklıdır.
         </div>
     </div>
 </body>
