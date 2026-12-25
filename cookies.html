@@ -1,84 +1,87 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Çerez ve SDK Tercihleri - Minik Adımlar (Tiny Steps)</title>
-    <meta name="description" content="Minik Adımlar (Tiny Steps) web çerezleri ve mobil reklam gizliliği tercihleri.">
-    <style>
-        :root {
-            --bg: #fbf8fd;
-            --surface: #ffffff;
-            --ink: #2a2150;
-            --muted: #64587e;
-            --primary: #6e4bd8;
-            --line: #ebe4f5;
-        }
-        * { box-sizing: border-box; }
-        body {
-            font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            background: var(--bg);
-            color: var(--ink);
-            margin: 0;
-            padding: 32px 16px;
-            line-height: 1.65;
-        }
-        main {
-            max-width: 780px;
-            margin: 0 auto;
-            background: var(--surface);
-            padding: 36px 28px;
-            border-radius: 24px;
-            border-top: 5px solid #ec5fa6;
-        }
-        h1 { margin: 0 0 8px; font-size: 28px; color: var(--ink); }
-        h2 { margin: 26px 0 8px; font-size: 19px; color: var(--primary); }
-        p, li { color: #3d335c; font-size: 15px; }
-        ul { padding-left: 20px; }
-        .meta { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
-        .card {
-            background: #fff0f5;
-            border-radius: 16px;
-            padding: 16px 18px;
-            margin: 18px 0;
-        }
-        .back {
-            display: inline-block;
-            margin-top: 24px;
-            color: var(--primary);
-            font-weight: 600;
-            text-decoration: none;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Çerez ve SDK Tercihleri - Minik Adımlar (Tiny Steps)</title>
+  <meta name="description" content="Minik Adımlar (Tiny Steps) yasal web sayfalarında çerez kullanımı ve mobil uygulamada SDK/reklam tercihleri.">
+  <link rel="stylesheet" href="assets/legal.css">
 </head>
 <body>
-<main>
-    <h1>Çerez ve SDK Tercihleri</h1>
-    <div class="meta">Son güncelleme: 25 Aralık 2026 · Uygulama: Minik Adımlar (Tiny Steps) · com.hcelenk.minikadimlar</div>
-
-    <p>Bu sayfa, Minik Adımlar (Tiny Steps) yasal web sayfalarında kullanılan çerezleri ve Android mobil uygulamasında yer alan üçüncü taraf SDK tercihlerini açıklar.</p>
-
-    <h2>1. Web Sayfalarında Çerez Kullanımı</h2>
-    <p>Bu bilgilendirme sayfaları statik olarak sunulur; tarafımızdan reklam veya izleme amaçlı birinci taraf çerez yerleştirilmez. Tarayıcınızın ayarlarından çerezleri istediğiniz zaman görüntüleyebilir veya silebilirsiniz.</p>
-
-    <h2>2. Mobil Uygulamada Kullanılan SDK’lar</h2>
-    <ul>
-        <li><strong>Firebase Authentication:</strong> Yalnızca giriş, oturum yönetimi ve hesap güvenliği için çalışır.</li>
-        <li><strong>Google Mobile Ads (AdMob) &amp; Google UMP:</strong> Ücretsiz sürümde uygun ekranların en altında sabit, kişiselleştirilmemiş banner reklam göstermek ve ilgili bölgelerde izin (onay) toplamak amacıyla kullanılır.</li>
-    </ul>
-
-    <div class="card">
-        <strong>Tercihlerinizi nasıl değiştirirsiniz?</strong><br>
-        <ul>
-            <li><strong>Uygulama içinden:</strong> İzin formunun gerekli olduğu bölgelerde <em>Profil → Ayarlar → Reklam gizliliği tercihleri</em> seçeneğini açarak tercihinizi güncelleyebilirsiniz.</li>
-            <li><strong>Cihaz ayarlarından:</strong> Android cihazınızda <em>Ayarlar → Google → Reklamlar</em> menüsünden reklam kimliğini sıfırlayabilir veya silebilirsiniz.</li>
-        </ul>
+  <header class="hero">
+    <div class="hero-inner">
+      <nav class="top-nav" aria-label="Yasal dokümanlar">
+        <a href="terms-of-service.html">Kullanım Şartları</a>
+        <a href="privacy-policy.html">Gizlilik Politikamız</a>
+        <a href="kvkk.html">KVKK Aydınlatma Metni</a>
+        <a href="delete-account.html">Hesap Silme</a>
+      </nav>
+      <h1>Çerez ve SDK Tercihleri</h1>
+      <p class="hero-desc">Bu sayfa, bilgilendirme web sayfalarında çerez kullanımını ve Android uygulamasında çalışan üçüncü taraf SDK tercihlerini açıklar.</p>
+      <div class="hero-meta">
+        <span>Son güncelleme: 25 Aralık 2026</span>
+        <span class="dot">·</span>
+        <span>4 bölüm</span>
+      </div>
     </div>
+  </header>
 
-    <h2>3. İletişim</h2>
-    <p>Sorularınız için <a href="mailto:info@hasancelenk.com">info@hasancelenk.com</a> adresinden bize ulaşabilirsiniz.</p>
+  <main class="layout">
+    <aside class="toc" aria-label="Bu sayfada">
+      <button type="button" class="toc-toggle" aria-expanded="true">
+        <span>Bu sayfada</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+      </button>
+      <ul class="toc-list">
+        <li><a href="#c1"><span class="num">1.</span><span>Web Sayfalarında Çerezler</span></a></li>
+        <li><a href="#c2"><span class="num">2.</span><span>Uygulamadaki SDK’lar</span></a></li>
+        <li><a href="#c3"><span class="num">3.</span><span>Tercihlerini Yönetme</span></a></li>
+        <li><a href="#c4"><span class="num">4.</span><span>İletişim</span></a></li>
+      </ul>
+    </aside>
 
-    <a class="back" href="index.html">← Tüm Yasal Dokümanlara Dön</a>
-</main>
+    <article class="content">
+      <section class="doc-section" id="c1">
+        <h2><span class="num">1.</span> Web Sayfalarında Çerezler</h2>
+        <p>Bu yasal bilgilendirme sayfaları statik olarak sunulur; tarafımızdan reklam veya kullanıcı takibi amaçlı birinci taraf çerez yerleştirilmez. Tarayıcının gizlilik ayarlarından çerezleri dilediğin zaman görüntüleyebilir veya temizleyebilirsin.</p>
+      </section>
+
+      <section class="doc-section" id="c2">
+        <h2><span class="num">2.</span> Uygulamadaki SDK’lar</h2>
+        <ul>
+          <li><strong>Google Firebase Authentication:</strong> Yalnızca giriş, oturum yönetimi, parola sıfırlama ve hesap güvenliği için çalışır.</li>
+          <li><strong>Google Mobile Ads (AdMob) &amp; Google UMP:</strong> Ücretsiz sürümde uygun ekranların altında sabit, kişiselleştirilmemiş banner reklam göstermek ve gerekli bölgelerde izin (onay) toplamak amacıyla kullanılır.</li>
+        </ul>
+      </section>
+
+      <section class="doc-section" id="c3">
+        <h2><span class="num">3.</span> Tercihlerini Yönetme</h2>
+        <div class="note-box">
+          <ul>
+            <li><strong>Uygulama içinden:</strong> İzin formunun gerekli olduğu bölgelerde <em>Profil → Ayarlar → Reklam gizliliği tercihleri</em> seçeneğinden onay tercihini güncelleyebilirsin.</li>
+            <li><strong>Android cihaz ayarlarından:</strong> <em>Ayarlar → Google → Reklamlar</em> menüsünden reklam kimliğini sıfırlayabilir veya silebilirsin.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="doc-section" id="c4">
+        <h2><span class="num">4.</span> İletişim</h2>
+        <p>Soruların için <a href="mailto:info@hasancelenk.com">info@hasancelenk.com</a> adresinden bize ulaşabilirsin.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Minik Adımlar (Tiny Steps) · Hasan ÇELENK · <code>com.hcelenk.minikadimlar</code></span>
+      <div class="footer-links">
+        <a href="index.html">Tüm Belgeler</a>
+        <a href="privacy-policy.html">Gizlilik Politikamız</a>
+        <a href="mailto:info@hasancelenk.com">info@hasancelenk.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/legal.js"></script>
 </body>
 </html>
