@@ -19,7 +19,7 @@
       <h1>KVKK Aydınlatma Metni</h1>
       <p class="hero-desc">6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında kişisel verilerinin hangi amaçlarla ve nasıl işlendiğini açıklayan bilgilendirme metnidir.</p>
       <div class="hero-meta">
-        <span>Son güncelleme: 25 Aralık 2026</span>
+        <span>Son güncelleme: 26 Aralık 2026</span>
         <span class="dot">·</span>
         <span>8 bölüm</span>
       </div>
@@ -73,7 +73,11 @@
               </tr>
               <tr>
                 <td><strong>Cihaz İçi Uygulama Verileri</strong></td>
-                <td>Çocuk profilleri, rutin kayıtları (emzirme, biberon, sağım, bez, uyku, banyo), anılar, fotoğraflar, listeler, su ve ruh hali notları. (<em>Yalnızca kullanıcının cihazında yerel olarak tutulur.</em>)</td>
+                <td>Çocuk profilleri (0–2 ve 2–10 yaş), rutin kayıtları, oyun/ödev/öğün/ekran süresi notları, haftalık yemek ve ders planı, ödül/kumbara not defteri, okul ve iletişim rehberi, anılar, fotoğraflar, listeler, su ve ruh hali notları. (<em>Varsayılan olarak yalnızca kullanıcının cihazında yerel olarak tutulur.</em>)</td>
+              </tr>
+              <tr>
+                <td><strong>İsteğe Bağlı Bakıcı Modu (Bulut)</strong></td>
+                <td>Yalnızca ebeveyn 6 haneli davet kodu oluşturduğunda; bebek/çocuk adı, seçili yaş grubu, çalışma gün/saati, Bakıcı Not Kartı, izin verilen görevler ve sınırlı bakım akışı (son 40 kayıt). <strong>Fotoğraflar, masraflar ve günlükler buluta gönderilmez.</strong> (<em>Google Cloud Firestore</em>)</td>
               </tr>
               <tr>
                 <td><strong>Teknik ve Reklam Verileri</strong></td>
@@ -112,7 +116,7 @@
 
       <section class="doc-section" id="k5">
         <h2><span class="num">5.</span> Aktarım ve Yurt Dışı İşleme</h2>
-        <p>Kimlik doğrulama için <strong>Google Firebase Authentication</strong>, reklam sunumu ve izin yönetimi için <strong>Google Mobile Ads / Google UMP</strong> kullanıldığından bazı teknik ve hesap verileri Türkiye dışındaki sunucularda işlenebilir. Bu aktarımlarda KVKK’nın 9. maddesinde öngörülen güvenceler ve ilgili sağlayıcıların güvenlik tedbirleri geçerlidir.</p>
+        <p>Kimlik doğrulama için <strong>Google Firebase Authentication</strong>, isteğe bağlı iki telefonlu Bakıcı Modu senkronizasyonu için <strong>Google Cloud Firestore</strong>, reklam sunumu ve izin yönetimi için <strong>Google Mobile Ads / Google UMP</strong> (banner ve isteğe bağlı ödüllü reklam) kullanıldığından bazı teknik ve hesap verileri Türkiye dışındaki sunucularda işlenebilir. Bu aktarımlarda KVKK’nın 9. maddesinde öngörülen güvenceler ve ilgili sağlayıcıların güvenlik tedbirleri geçerlidir.</p>
         <p>İsteğe bağlı olarak oluşturduğun şifreli yedek veya aile paylaşım dosyaları yalnızca senin seçtiğin konumda saklanır veya paylaştığın kişilere iletilir.</p>
       </section>
 
