@@ -66,13 +66,13 @@
 
       <section class="doc-section" id="p3">
         <h2><span class="num">3.</span> Cihazda Saklanan Veriler</h2>
-        <p>Aşağıdaki veriler <strong>yalnızca senin cihazında</strong>, hesap ve profil bazında şifreli yerel depolamada tutulur ve otomatik olarak bulut sunucularımıza gönderilmez:</p>
+        <p>Aşağıdaki veriler <strong>varsayılan olarak yalnızca senin cihazında</strong>, hesap ve profil bazında şifreli yerel depolamada tutulur ve sen istemedikçe bulut sunucularımıza gönderilmez:</p>
         <ul>
-          <li>Çocuk profili adı, doğum günü ve isteğe bağlı tema/cinsiyet tercihi</li>
+          <li>Çocuk profili adı, doğum günü, isteğe bağlı profil fotoğrafı ve tema/cinsiyet tercihi</li>
           <li>Rutin kayıtları (emzirme, biberon, süt sağma, anne sütü stoğu, bez değişimi, uyku, banyo, ek gıda günlüğü)</li>
           <li>Ajanda notları, hatırlatıcılar, günlük ve mektuplar, fotoğraflar, hatıra kartları ve kolajlar</li>
-          <li>Hazırlık çantası, alışveriş, bebek odası, ev hazırlığı, görev, seyahat listeleri, masraflar ve stok takibi</li>
-          <li>Günlük su, ruh hali notları ve uygulama içi tercihler (otomatik/manuel tema, dil, favori sesler vb.)</li>
+          <li>Hazırlık çantası, alışveriş, bebek odası, ev hazırlığı, baby shower davetli/mekan bilgileri, görev, seyahat listeleri, masraflar ve stok takibi</li>
+          <li>Günlük su, ruh hali notları, bakıcı not kartı ve uygulama içi tercihler (otomatik/manuel tema, dil, favori sesler vb.)</li>
         </ul>
         <p><strong>Diğer Uygulamalarım:</strong> Ayarlar ekranındaki “Diğer Uygulamalarım” bölümü, geliştiricinin diğer uygulamalarını göstermek için yalnızca herkese açık ve salt okunur <code>apps.json</code> katalog dosyasını indirir; bu istekte <strong>hiçbir kullanıcı veya bebek verisi gönderilmez.</strong></p>
       </section>
@@ -89,12 +89,13 @@
       </section>
 
       <section class="doc-section" id="p5">
-        <h2><span class="num">5.</span> İsteğe Bağlı Yedek ve Paylaşım</h2>
+        <h2><span class="num">5.</span> İsteğe Bağlı Yedek, Aile Paylaşımı ve Bakıcı Modu</h2>
         <ul>
-          <li><strong>Profil yedeği:</strong> Seçili profilin rutinlerini, günlüklerini, fotoğraflarını ve listelerini içerir.</li>
-          <li><strong>Aile paylaşım dosyası:</strong> Profil adını, rutinleri, görevleri, alışveriş/seyahat listesini, etkinlikleri ve isim oylamalarını içerir. Fotoğraflar, mektuplar ve özel günlük bu dosyaya alınmaz.</li>
-          <li>Her iki dosya da seçtiğin parolayla şifrelenir. Dosya konumunu Android dosya seçicisinde sen belirlersin. Bulut depolama seçersen dosya ilgili sağlayıcıya gönderilebilir.</li>
-          <li>Dışarı aktarılan JPEG, PDF ve MP4 dosyaları şifresizdir; silinmeleri senin kontrolündedir.</li>
+          <li><strong>İki Telefonlu Canlı Bakıcı Modu (Google Cloud Firestore):</strong> İsteğe bağlıdır. Yalnızca ebeveyn 6 haneli tek kullanımlık bir davet kodu oluşturduğunda; çocuk/bebek adı, seçilen yaş grubu (0–2 veya 2–10 yaş), çalışma gün/saat programı, Bakıcı Not Kartı, izin verilen görev listesi ve sınırlı bakım kayıtları (en fazla son 40 kayıt) <strong>Google Cloud Firestore</strong> üzerinde tek bir oturum dokümanında şifreli bağlantı (HTTPS/TLS) ile tutulur. <strong>Fotoğraflar, masraflar ve özel günlükler asla buluta yüklenmez.</strong> Ebeveyn “Erişimi Kaldır” dediğinde bakıcının canlı erişimi anında kesilir.</li>
+          <li><strong>Profil yedeği (.tiny):</strong> Seçili profilin rutinlerini, günlüklerini, fotoğraflarını ve listelerini içerir.</li>
+          <li><strong>Aile paylaşım dosyası (.tiny):</strong> Profil adını, rutinleri, görevleri, alışveriş/seyahat listesini, etkinlikleri ve isim oylamalarını içerir. Fotoğraflar, mektuplar ve özel günlük bu dosyaya alınmaz.</li>
+          <li>Her iki dosya da seçtiğin parolayla şifrelenir. Dosya konumunu Android dosya seçicisinde sen belirlersin. Bulut depolama veya WhatsApp gibi bir paylaşım kanalı seçersen dosya ilgili sağlayıcı üzerinden iletilir.</li>
+          <li>Dışarı aktarılan JPEG, PNG, PDF, TXT, CSV ve MP4 dosyaları şifresizdir; silinmeleri senin kontrolündedir.</li>
         </ul>
       </section>
 
@@ -116,12 +117,12 @@
 
       <section class="doc-section" id="p8">
         <h2><span class="num">8.</span> Veri Güvenliği</h2>
-        <p>Kayıtların cihazda hesap ve profil bazında ayrılarak şifreli yerel alanda saklanır. Yedek ve aile paylaşım dosyaları kullanıcı parolasıyla korunur. Kimlik doğrulama iletişimi HTTPS/TLS ile şifrelenir.</p>
+        <p>Kayıtların cihazda hesap ve profil bazında ayrılarak şifreli yerel alanda saklanır. Yedek ve aile paylaşım dosyaları kullanıcı parolasıyla korunur. İsteğe bağlı iki telefonlu Bakıcı Modu oturumları, Firestore güvenlik kurallarıyla yalnızca oturum sahibi ebeveyn ve 6 haneli davet koduyla katılan yetkili bakıcı hesabına açık olacak şekilde sınırlandırılmıştır. Tüm bulut ve kimlik doğrulama iletişimi HTTPS/TLS ile şifrelenir.</p>
       </section>
 
       <section class="doc-section" id="p9">
         <h2><span class="num">9.</span> Saklama Süresi</h2>
-        <p>Yerel kayıtlar sen silene, uygulamayı kaldırana veya cihaz verilerini temizleyene kadar cihazda kalır. Firebase hesap kimliği, hesap silinene kadar saklanır. Daha önce gönderilen destek e-postaları veya üçüncü taraf hizmet sağlayıcıların güvenlik günlükleri hesap silme işlemiyle otomatik olarak kaldırılmaz.</p>
+        <p>Yerel kayıtlar sen silene, uygulamayı kaldırana veya cihaz verilerini temizleyene kadar cihazda kalır. İsteğe bağlı Bakıcı Modu oturumları ebeveyn “Erişimi Kaldır” seçeneğini kullanana veya oturumu kapatana kadar Firestore’da aktif tutulur. Firebase hesap kimliği, hesap silinene kadar saklanır. Daha önce gönderilen destek e-postaları veya üçüncü taraf hizmet sağlayıcıların güvenlik günlükleri hesap silme işlemiyle otomatik olarak kaldırılmaz.</p>
       </section>
 
       <section class="doc-section" id="p10">
