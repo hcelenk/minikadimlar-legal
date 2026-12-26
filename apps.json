@@ -1,0 +1,27 @@
+{
+  "developer": "Hasan ÇELENK",
+  "developerHandle": "hcelenk",
+  "developerUrl": "https://play.google.com/store/apps/developer?id=hcelenk",
+  "email": "info@hasancelenk.com",
+  "updatedAt": "2026-12-26",
+  "apps": [
+    {
+      "id": "com.melvora.app",
+      "name": "Melvora: Galeri ve Kasa",
+      "tagline": "Fotoğraflarını düzenle, kopyaları incele ve özel dosyalarını kasada sakla.",
+      "taglineEn": "Organize photos, review duplicates, and protect private files in a vault.",
+      "iconUrl": "https://play-lh.googleusercontent.com/uoytJ2_mFzD2rt7om02gsq7nciJMFE_TjBwC05Gz0giPA4U85WGRCelMFRTkGCfdJsyeDkvehDNPZRz5ZoETUw=w240-h480-rw",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.melvora.app",
+      "category": "Araçlar"
+    },
+    {
+      "id": "com.hcelenk.minikadimlar",
+      "name": "Minik Adımlar",
+      "tagline": "Bebek günlük düzeni, anılar, hatıra kartları ve aile ajandası.",
+      "taglineEn": "Baby daily routines, memories, milestone cards, and family agenda.",
+      "iconUrl": "",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.hcelenk.minikadimlar",
+      "category": "Ebeveynlik"
+    }
+  ]
+}
